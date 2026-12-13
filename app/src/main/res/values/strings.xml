@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hub de Toques</string>
+    <string name="service_description">Dibuja botones y un joystick encima de otras apps. Al tocarlos, simula un toque en la zona que hayas marcado. No lee ni guarda el contenido de tu pantalla.</string>
+</resources>
